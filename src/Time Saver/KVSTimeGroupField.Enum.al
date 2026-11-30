@@ -3,36 +3,47 @@ enum 70104 "KVS Time Group Field"
     Caption = 'Time Group Field';
     Extensible = true;
 
-    value(0; "Date")
+    // What the grouping key can be built from. These are levels of detail only -
+    // including Source List in the key says nothing about what a List means.
+
+    value(0; "Entry Date")
     {
         Caption = 'Date';
     }
-    value(1; "Project No.")
+    value(1; "Source Space")
     {
-        Caption = 'Project No.';
+        Caption = 'Source Space';
     }
-    value(2; "Project Task No.")
+    value(2; "Source Folder")
     {
-        Caption = 'Project Task No.';
+        Caption = 'Source Folder';
     }
-    value(3; "Source Task")
+    value(3; "Source List")
+    {
+        Caption = 'Source List';
+    }
+    value(4; "Source Budget Code")
+    {
+        Caption = 'Source Budget Code';
+    }
+    value(5; "Source Task")
     {
         Caption = 'Source Task';
     }
-    value(4; "Work Type Code")
+    value(6; "Source Category")
     {
-        Caption = 'Work Type Code';
+        Caption = 'Source Category';
     }
-    value(5; "Task Type")
+    value(7; "Source User")
     {
-        Caption = 'Task Type';
+        Caption = 'Source User';
     }
-    value(6; Billable)
+    value(8; Billable)
     {
         Caption = 'Billable';
     }
-    value(7; "Project Member")
+    value(9; "Source Project Code")
     {
-        Caption = 'Project Member';
+        Caption = 'Source Project Code';
     }
 }
