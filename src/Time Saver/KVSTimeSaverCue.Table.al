@@ -15,9 +15,8 @@ table 70008 "KVS Time Saver Cue"
         {
             Caption = 'Time Entries - Open';
             FieldClass = FlowField;
-            // Not yet in a journal and not closed.
-            CalcFormula = count("KVS Time Entry" where(Closed = const(false),
-                                                       "Jnl. Line No." = const(0)));
+            // Not closed - whether or not it is on a journal line yet.
+            CalcFormula = count("KVS Time Entry" where(Closed = const(false)));
             Editable = false;
         }
         field(11; "Time Jnl. Lines"; Integer)

@@ -17,24 +17,23 @@ page 70211 "KVS Time Saver Activities"
 
                 field("Open Time Entries"; Rec."Open Time Entries")
                 {
-                    ToolTip = 'Specifies how many imported time entries are not yet in a journal.';
+                    ToolTip = 'Specifies how many imported time entries are not yet closed, including those already on a journal line.';
 
                     trigger OnDrillDown()
                     var
                         TimeEntry: Record "KVS Time Entry";
                     begin
                         TimeEntry.SetRange(Closed, false);
-                        TimeEntry.SetRange("Jnl. Line No.", 0);
                         Page.Run(Page::"KVS Time Entries", TimeEntry);
                     end;
                 }
                 field("Time Jnl. Lines"; Rec."Time Jnl. Lines")
                 {
-                    ToolTip = 'Specifies how many journal lines there are across all batches. Choose it to pick a batch.';
+                    ToolTip = 'Specifies how many journal lines there are across all batches. Choose it to see them all together.';
 
                     trigger OnDrillDown()
                     begin
-                        Page.Run(Page::"KVS Project Time Jnl. Batches");
+                        Page.Run(Page::"KVS Project Time Jnl. Lines");
                     end;
                 }
                 field("Hrs Waiting to Post"; Rec."Hrs Waiting to Post")

@@ -35,6 +35,7 @@ permissionset 70000 "KVS Time Saver"
         page "KVS Time Source Mappings" = X,
         page "KVS Time Entry API" = X,
         page "KVS Project Time Jnl. Batches" = X,
+        page "KVS Project Time Jnl. Lines" = X,
         page "KVS Source Level Mappings" = X,
         page "KVS Project Time Entries" = X,
         page "KVS Time Saver RC" = X,

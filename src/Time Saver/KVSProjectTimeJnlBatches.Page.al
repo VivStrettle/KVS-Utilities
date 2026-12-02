@@ -20,7 +20,7 @@ page 70206 "KVS Project Time Jnl. Batches"
                     // link. In Edit List mode the name stays editable as normal.
                     trigger OnDrillDown()
                     begin
-                        OpenJournal();
+                        RunJournal();
                     end;
                 }
                 field(Description; Rec.Description)
@@ -57,13 +57,13 @@ page 70206 "KVS Project Time Jnl. Batches"
 
                 trigger OnAction()
                 begin
-                    OpenJournal();
+                    RunJournal();
                 end;
             }
         }
     }
 
-    local procedure OpenJournal()
+    local procedure RunJournal()
     var
         JnlLine: Record "KVS Project Time Jnl. Line";
     begin

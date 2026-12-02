@@ -33,7 +33,7 @@ page 70208 "KVS Project Time Entries"
                 }
                 field("Project Task No."; Rec."Project Task No.")
                 {
-                    ToolTip = 'Specifies the project task, which is the budget the work is charged to.';
+                    ToolTip = 'Specifies the project task, which is the budget the work is charged to. Can be corrected after posting.';
                 }
                 field("Work Type Code"; Rec."Work Type Code")
                 {

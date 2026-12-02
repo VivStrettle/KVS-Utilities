@@ -62,7 +62,6 @@ table 70002 "KVS Project Time Entry"
         {
             Caption = 'Project Task No.';
             TableRelation = "Job Task"."Job Task No." where("Job No." = field("Project No."));
-            Editable = false;
         }
         field(23; "Work Type Code"; Code[10])
         {
